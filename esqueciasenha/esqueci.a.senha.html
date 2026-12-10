@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar senha - One Piece Store</title>
+    <link rel="stylesheet" href="esqueci.css">
+</head>
+
+<body>
+
+    <form onsubmit="event.preventDefault(); recuperarSenha()">
+
+        <div class="recovery-container">
+
+
+            <aside class="sidebar">
+                <div class="logo-icon">海賊</div>
+                <nav class="nav-icons">
+                    <a href="../index.html" title="Home">⚓</a>
+                    <a href="../login/login.html" title="Login">👤</a>
+                    <a href="../cadastro/cadastro.html" title="Cadastrar">📝</a>
+                </nav>
+            </aside>
+
+
+            <main class="main-content">
+                <div class="recovery-card">
+
+                    <span class="badge">Recuperação</span>
+                    <h1>Recuperar Senha</h1>
+                    <p class="recovery-subtitle">Perdeu a chave do seu baú? Digite seu e-mail cadastrado abaixo para
+                        receber
+                        as instruções.</p>
+
+                    <form action="../login/login.html">
+                        <div class="input-group">
+                            <label for="email-recuperacao">E-mail cadastrado:</label>
+                            <input type="email" id="email-recuperacao" name="email" placeholder="seu.email@exemplo.com"
+                                required>
+                        </div>
+
+                        <button type="submit" class="btn-primary">Enviar Link</button>
+                    </form>
+
+                    <div class="form-footer">
+                        <p><a href="../login/login.html">Lembrou a senha? Voltar ao Login</a></p>
+                    </div>
+
+                </div>
+            </main>
+
+    </form>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>2026. One Piece Store</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
